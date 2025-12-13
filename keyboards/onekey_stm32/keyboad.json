@@ -1,0 +1,18 @@
+{
+  "keyboard_name": "OneKey STM32",
+  "manufacturer": "Custom",
+  "usb": {
+    "vid": "0xFEED",
+    "pid": "0x0001",
+    "device_version": "1.0.0"
+  },
+  "processor": "STM32F103",
+  "bootloader": "stm32-dfu",
+  "features": {
+    "bootmagic": false,
+    "command": false,
+    "console": false,
+    "extrakey": false,
+    "mousekey": false
+  }
+}
