@@ -1,0 +1,1 @@
+BOOTLOADER = stm32duino
